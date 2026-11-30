@@ -6,6 +6,11 @@
     <title>BERDIKARI HUB — Affiliate Berdikari Pagerbarang Tegal</title>
     <meta name="description" content="Selamat Datang di Kumpulan Aplikasi Karya Affiliate Berdikari Pagerbarang Tegal. Semua aplikasi disediakan GRATIS.">
 
+    <!-- Favicon Lingkaran Futuristik Affiliate Berdikari (Transparan di luar lingkaran) -->
+    <link id="favicon-svg" rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 256 256'%3E%3Cdefs%3E%3Cfilter id='g1' x='-20%25' y='-20%25' width='140%25' height='140%25'%3E%3CfeGaussianBlur stdDeviation='3.5' result='b'/%3E%3CfeMerge%3E%3CfeMergeNode in='b'/%3E%3CfeMergeNode in='SourceGraphic'/%3E%3C/feMerge%3E%3C/filter%3E%3ClinearGradient id='em' x1='70' y1='25' x2='185' y2='155' gradientUnits='userSpaceOnUse'%3E%3Cstop offset='0%25' stop-color='%236ee7b7'/%3E%3Cstop offset='100%25' stop-color='%2310b981'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='128' cy='128' r='120' fill='%23071318' stroke='%2334d399' stroke-width='7'/%3E%3Cg filter='url(%23g1)'%3E%3Cpath d='M128 28 L178 76 L161 92 L139 71 V126 C139 144 127 156 110 156 C94 156 83 145 83 131 C83 117 94 106 109 106 C114 106 117 107 119 109 V71 L97 92 L80 76 Z' fill='none' stroke='url(%23em)' stroke-width='5' stroke-linejoin='round'/%3E%3Cpath d='M128 40 V126 C128 138 119 145 110 145 C100 145 94 139 94 131 C94 123 100 117 109 117 C114 117 118 119 120 123 M119 54 V78 M139 52 V68 M104 66 L119 52 M152 66 L139 52' fill='none' stroke='%236ee7b7' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='128' cy='40' r='3.5' fill='%236ee7b7'/%3E%3Ccircle cx='119' cy='79' r='3' fill='%2334d399'/%3E%3Ccircle cx='110' cy='131' r='3.5' fill='%236ee7b7'/%3E%3C/g%3E%3Cg filter='url(%23g1)' fill='%2338bdf8' font-family='system-ui,-apple-system,Segoe UI,Roboto,sans-serif' font-weight='900' text-anchor='middle'%3E%3Ctext x='128' y='188' font-size='27' letter-spacing='1.5'%3EAFFILIATE%3C/text%3E%3Ctext x='128' y='215' font-size='27' letter-spacing='1.5'%3EBERDIKARI%3C/text%3E%3C/g%3E%3C/svg%3E">
+    <link id="favicon-png" rel="alternate icon" type="image/png" sizes="192x192" href="">
+    <link id="apple-touch-icon" rel="apple-touch-icon" sizes="180x180" href="">
+
     <!-- Inisialisasi Tema Awal (Default Mode Gelap sesuai desain, menyimpan pilihan di localStorage) -->
     <script>
         (function () {
@@ -426,33 +431,61 @@
             align-items: center;
             justify-content: center;
             flex-shrink: 0;
-            box-shadow: inset 0 0 14px rgba(94, 234, 212, 0.08);
+            color: var(--accent-cyan);
+            box-shadow: inset 0 0 18px rgba(94, 234, 212, 0.08);
         }
 
         .app-icon-box svg {
             width: 36px;
             height: 36px;
-            color: var(--accent-cyan);
             filter: drop-shadow(0 0 6px var(--logo-glow));
         }
 
         .app-info {
             display: flex;
             flex-direction: column;
-            gap: 0.2rem;
+            gap: 0.25rem;
         }
 
         .app-name {
-            font-size: 1.3rem;
+            font-size: 1.38rem;
             font-weight: 800;
-            letter-spacing: 0.03em;
-            text-transform: uppercase;
+            letter-spacing: 0.02em;
             color: var(--text-main);
             line-height: 1.2;
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.45rem;
         }
 
         .app-name .accent-tag {
             color: var(--accent-cyan);
+        }
+
+        /* Label NEW Futuristik Statis (Bersih & Rapi) */
+        .badge-new {
+            display: inline-flex;
+            align-items: center;
+            padding: 0.2rem 0.58rem;
+            border-radius: 999px;
+            font-size: 0.66rem;
+            font-weight: 800;
+            letter-spacing: 0.09em;
+            line-height: 1;
+            text-transform: uppercase;
+            color: #042f2e;
+            background: linear-gradient(135deg, #34d399 0%, #22d3ee 100%);
+            border: 1px solid rgba(110, 231, 183, 0.85);
+            box-shadow: 0 0 12px rgba(52, 211, 153, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.65);
+            vertical-align: middle;
+        }
+
+        html:not(.dark) .badge-new {
+            color: #ffffff;
+            background: linear-gradient(135deg, #059669 0%, #0d9488 100%);
+            border-color: rgba(5, 150, 105, 0.65);
+            box-shadow: 0 2px 10px rgba(13, 148, 136, 0.35);
         }
 
         .app-subtitle {
@@ -889,7 +922,7 @@
                         <span class="highlight-mint">Affiliate Berdikari</span> Pagerbarang Tegal
                     </h1>
                     <p class="hero-subtitle">
-                        Semua aplikasi di sini disediakan <span class="highlight-gratis">Gratis</span> untuk semua orang yang sedang berjuang untuk <span class="highlight-gratis">Merubah Nasib Menjemput Kemakmuran!</span>
+                        Semua aplikasi di sini disediakan <span class="highlight-gratis">GRATIS</span> untuk semua orang yang sedang berjuang untuk <span class="highlight-gratis">Merubah Nasib untuk Menjemput Kemakmuran!</span>
                     </p>
                 </div>
             </section>
@@ -899,7 +932,7 @@
                 <div class="apps-grid">
 
                     <!-- ======================================================
-                         KARTU APLIKASI 1: BERDIKARI VO (Voice Over)
+                         KARTU APLIKASI 1: BERDIKARI VO-1.1 (Voice Over)
                          ====================================================== -->
                     <article class="app-card">
                         <div class="card-header">
@@ -914,13 +947,13 @@
                                 </svg>
                             </div>
                             <div class="app-info">
-                                <h2 class="app-name">BERDIKARI <span class="accent-tag">VO</span></h2>
-                                <p class="app-subtitle">Voice Over</p>
+                                <h2 class="app-name">BERDIKARI <span class="accent-tag">VO-1.1</span></h2>
+                                <p class="app-subtitle">Voice Over &bull; Versi 1.1</p>
                             </div>
                         </div>
 
                         <div class="card-actions">
-                            <!-- Link Aplikasi BERDIKARI VO -->
+                            <!-- Link Aplikasi BERDIKARI VO-1.1 -->
                             <a href="https://bit.ly/berdikari-vo2" target="_blank" rel="noopener noreferrer" class="btn-open-app">
                                 BUKA APLIKASI
                             </a>
@@ -929,7 +962,7 @@
                             <button type="button"
                                     class="btn-tutorial-yt js-open-tutorial"
                                     data-video-id="RyCi1jN2WC8"
-                                    data-video-title="Tutorial BERDIKARI VO (Voice Over)"
+                                    data-video-title="Tutorial BERDIKARI VO-1.1"
                                     data-youtube-url="https://youtu.be/RyCi1jN2WC8?si=ZuDjm0jGXbYthqhr">
                                 <span>TUTORIAL YOUTUBE</span>
                                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -940,7 +973,51 @@
                     </article>
 
                     <!-- ======================================================
-                         KARTU APLIKASI 2: BERDIKARI SG (Scene Generator)
+                         KARTU APLIKASI 2: BERDIKARI VO-2.0 (Voice Over)
+                         ====================================================== -->
+                    <article class="app-card">
+                        <div class="card-header">
+                            <div class="app-icon-box" aria-hidden="true">
+                                <!-- Ikon Mikrofon Neon Modern + Aksen Bintang AI 2.0 -->
+                                <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <rect x="14.5" y="7" width="9" height="15.5" rx="4.5" stroke="currentColor" stroke-width="2.1"/>
+                                    <path d="M10 19C10 23.9706 14.0294 28 19 28C23.9706 28 28 23.9706 28 19" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>
+                                    <path d="M19 28V33.5M14 33.5H24" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>
+                                    <!-- Gelombang Suara Kiri -->
+                                    <path d="M6 16.5V21.5M3 18V20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    <!-- Aksen Kilau AI / Generasi 2.0 di Kanan Atas -->
+                                    <path d="M32 6L33.1 9.4L36.5 10.5L33.1 11.6L32 15L30.9 11.6L27.5 10.5L30.9 9.4L32 6Z" fill="currentColor"/>
+                                    <circle cx="34.5" cy="18.5" r="1.4" fill="currentColor"/>
+                                </svg>
+                            </div>
+                            <div class="app-info">
+                                <h2 class="app-name">BERDIKARI <span class="accent-tag">VO-2.0</span> <span class="badge-new">NEW</span></h2>
+                                <p class="app-subtitle">Voice Over &bull; Generasi Terbaru</p>
+                            </div>
+                        </div>
+
+                        <div class="card-actions">
+                            <!-- Link Aplikasi BERDIKARI VO-2.0 -->
+                            <a href="https://share.gemini.google/yTUxtZCsITxj" target="_blank" rel="noopener noreferrer" class="btn-open-app">
+                                BUKA APLIKASI
+                            </a>
+
+                            <!-- Tombol Review Video Tutorial BERDIKARI VO-2.0 Langsung di Halaman -->
+                            <button type="button"
+                                    class="btn-tutorial-yt js-open-tutorial"
+                                    data-video-id="FyKgdol1_Oo"
+                                    data-video-title="Tutorial BERDIKARI VO-2.0"
+                                    data-youtube-url="https://youtu.be/FyKgdol1_Oo?si=5ncDvhp0xQ-z5TFm">
+                                <span>TUTORIAL YOUTUBE</span>
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                    <path d="M21.582 6.186a2.506 2.506 0 0 0-1.768-1.768C18.254 4 12 4 12 4s-6.254 0-7.814.418c-.86.23-1.538.908-1.768 1.768C2 7.746 2 12 2 12s0 4.254.418 5.814c.23.86.908 1.538 1.768 1.768C5.746 20 12 20 12 20s6.254 0 7.814-.418a2.505 2.505 0 0 0 1.768-1.768C22 16.254 22 12 22 12s0-4.254-.418-5.814zM10 15.464V8.536L16 12l-6 3.464z"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- ======================================================
+                         KARTU APLIKASI 3: BERDIKARI SG (Scene Generator)
                          ====================================================== -->
                     <article class="app-card">
                         <div class="card-header">
@@ -969,7 +1046,7 @@
                             <button type="button"
                                     class="btn-tutorial-yt js-open-tutorial"
                                     data-video-id="j_D-QOdHd3s"
-                                    data-video-title="Tutorial BERDIKARI SG (Scene Generator)"
+                                    data-video-title="Tutorial BERDIKARI SG"
                                     data-youtube-url="https://youtu.be/j_D-QOdHd3s?si=xyEoisKbz8N589kK">
                                 <span>TUTORIAL YOUTUBE</span>
                                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -1041,7 +1118,7 @@
          ====================================================================== -->
     <footer class="site-footer">
         <div class="container">
-            <p>&copy; BERDIKARI HUB — Affiliate Berdikari Pagerbarang Tegal</p>
+            <p>&copy; 2026 BERDIKARI HUB &bull; Affiliate Berdikari Pagerbarang Tegal</p>
         </div>
     </footer>
 
@@ -1070,6 +1147,8 @@
             var footerNote = document.getElementById('video-modal-footer-note');
             var sandboxPreview = document.getElementById('video-sandbox-preview');
             var sandboxPlayLink = document.getElementById('video-sandbox-play-link');
+            var sandboxCtaLabel = document.querySelector('.video-sandbox-cta-label');
+            var sandboxCaption = document.querySelector('.video-sandbox-caption');
             var tutorialBtns = document.querySelectorAll('.js-open-tutorial');
 
             // Deteksi apakah berjalan di sandboxed preview (null/about/blob/file origin atau nested iframe)
@@ -1095,21 +1174,49 @@
 
             function openTutorialModal(videoId, title, youtubeUrl) {
                 if (!modal || !modalIframe) return;
-                var targetYoutubeUrl = youtubeUrl || ('https://youtu.be/' + videoId);
+                var cleanVideoId = (videoId || '').trim();
+                var targetYoutubeUrl = youtubeUrl || (cleanVideoId ? 'https://youtu.be/' + cleanVideoId : 'https://www.youtube.com');
                 modalTitle.textContent = title || 'Tutorial Aplikasi';
                 fallbackLink.href = targetYoutubeUrl;
 
-                if (isSandboxedPreview()) {
+                if (!cleanVideoId) {
+                    // Tampilan pratinjau rapi saat ID video YouTube belum diisi (misal untuk menu baru BERDIKARI VO-2.0)
+                    modalIframe.src = '';
+                    modalIframe.classList.add('is-hidden');
+
+                    if (sandboxPreview) {
+                        sandboxPreview.style.backgroundImage = 'radial-gradient(circle at 50% 35%, rgba(94, 234, 212, 0.18), rgba(5, 11, 12, 0.96) 72%)';
+                        sandboxPreview.classList.add('is-visible');
+                    }
+                    if (sandboxPlayLink) {
+                        sandboxPlayLink.href = targetYoutubeUrl;
+                    }
+                    if (sandboxCtaLabel) {
+                        sandboxCtaLabel.textContent = 'Buka Tutorial di YouTube';
+                    }
+                    if (sandboxCaption) {
+                        sandboxCaption.textContent = 'Video tutorial sedang disiapkan. Tekan tombol di atas untuk mengunjungi saluran YouTube Affiliate Berdikari.';
+                    }
+                    if (footerNote) {
+                        footerNote.textContent = 'Tutorial BERDIKARI HUB';
+                    }
+                } else if (isSandboxedPreview()) {
                     // Sembunyikan iframe sepenuhnya di sandbox agar Error 153 tidak pernah muncul
                     modalIframe.src = '';
                     modalIframe.classList.add('is-hidden');
 
                     if (sandboxPreview) {
-                        sandboxPreview.style.backgroundImage = 'url("https://i.ytimg.com/vi/' + encodeURIComponent(videoId) + '/hqdefault.jpg")';
+                        sandboxPreview.style.backgroundImage = 'url("https://i.ytimg.com/vi/' + encodeURIComponent(cleanVideoId) + '/hqdefault.jpg")';
                         sandboxPreview.classList.add('is-visible');
                     }
                     if (sandboxPlayLink) {
                         sandboxPlayLink.href = targetYoutubeUrl;
+                    }
+                    if (sandboxCtaLabel) {
+                        sandboxCtaLabel.textContent = 'Putar Video Tutorial di YouTube';
+                    }
+                    if (sandboxCaption) {
+                        sandboxCaption.textContent = 'Pemutar langsung di dalam halaman otomatis aktif saat halaman ini sudah di-hosting di GitHub Pages.';
                     }
                     if (footerNote) {
                         footerNote.textContent = 'Pratinjau Sandbox BERDIKARI HUB';
@@ -1120,7 +1227,7 @@
                         sandboxPreview.classList.remove('is-visible');
                     }
                     modalIframe.classList.remove('is-hidden');
-                    modalIframe.src = 'https://www.youtube.com/embed/' + encodeURIComponent(videoId) + '?rel=0&modestbranding=1&playsinline=1';
+                    modalIframe.src = 'https://www.youtube.com/embed/' + encodeURIComponent(cleanVideoId) + '?rel=0&modestbranding=1&playsinline=1';
                     if (footerNote) {
                         footerNote.textContent = 'Tonton langsung di BERDIKARI HUB';
                     }
@@ -1145,9 +1252,7 @@
                     var videoId = btn.getAttribute('data-video-id');
                     var title = btn.getAttribute('data-video-title');
                     var youtubeUrl = btn.getAttribute('data-youtube-url');
-                    if (videoId) {
-                        openTutorialModal(videoId, title, youtubeUrl);
-                    }
+                    openTutorialModal(videoId, title, youtubeUrl);
                 });
             });
 
@@ -1168,6 +1273,31 @@
                     closeTutorialModal();
                 }
             });
+
+            // 3. Render Fallback PNG Favicon & Apple Touch Icon Beresolusi Tinggi via Canvas
+            (function generatePngFavicon() {
+                try {
+                    var svgLink = document.getElementById('favicon-svg');
+                    var pngLink = document.getElementById('favicon-png');
+                    var appleLink = document.getElementById('apple-touch-icon');
+                    if (!svgLink || !pngLink) return;
+
+                    var img = new Image();
+                    img.onload = function () {
+                        var canvas = document.createElement('canvas');
+                        canvas.width = 256;
+                        canvas.height = 256;
+                        var ctx = canvas.getContext('2d');
+                        if (!ctx) return;
+                        ctx.clearRect(0, 0, 256, 256);
+                        ctx.drawImage(img, 0, 0, 256, 256);
+                        var pngDataUrl = canvas.toDataURL('image/png');
+                        pngLink.href = pngDataUrl;
+                        if (appleLink) appleLink.href = pngDataUrl;
+                    };
+                    img.src = svgLink.href;
+                } catch (e) {}
+            })();
         })();
     </script>
 
